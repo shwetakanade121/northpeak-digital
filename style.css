@@ -803,3 +803,11 @@ font-size:1.7rem;
 }
 
 }
+
+form label{
+    display:block;
+    margin-bottom:8px;
+    margin-top:18px;
+    font-weight:600;
+    color:#222;
+}
